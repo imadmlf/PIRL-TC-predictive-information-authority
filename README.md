@@ -6,7 +6,7 @@ This repository studies when future information deserves to change the action of
 
 **Author:** Imad Maalouf · [Email](mailto:imadmaalouf02@gmail.com) · [GitHub @imadmlf](https://github.com/imadmlf)
 
-> Migration status: in progress. The historical reference is REV4 (28 November 2026), with numerical results inherited from REV3. This initial repository is not yet a verified runnable release. See the migration inventory and validation notes once available.
+> **Version 1.0.0 — Paper 1 with PID (source revision REV4).** The scientific reference is REV4 (28 November 2026), with numerical results inherited from REV3. A local reconstruction of this GitHub layout reproduced all 28 methods on CALIBRATION and EVALUATION using the original checkpoints. See [validation and migration notes](docs/MIGRATION_STATUS.md).
 
 ## Global scientific architecture
 
@@ -63,7 +63,7 @@ runs/            Local new runs (not tracked)
 | `archive/` | Legacy scripts kept separate from executable code. |
 | `runs/` | New local training/replay outputs, isolated from frozen reference files. |
 
-### Target file tree (v1.0.0)
+### File tree (v1.0.0)
 
 ```text
 PIRL-TC-predictive-information-authority/
@@ -98,18 +98,22 @@ PIRL-TC-predictive-information-authority/
 │   └── 11bis_PID_Refined_hybrid_predictive_hold.ipynb
 ├── data/
 │   ├── README.md
-│   ├── mono_D.npz
-│   └── episodes_D.csv
-├── checkpoints/          # 38 historical models + manifest
+│   ├── SHA256.json
+│   ├── episodes_D.csv
+│   ├── parts/             # 15 chunks of original mono_D.npz
+│   └── restore_data.py    # restores mono_D.npz locally
+├── checkpoints/          # 38 historical models + manifest + README
 ├── results/
-│   ├── tables/
-│   ├── training_logs/
-│   └── reproducibility/
+│   ├── tables/           # archived CSVs and two chunked episode tables
+│   ├── training_logs/    # 39 original logs
+│   ├── reproducibility/
+│   └── restore_tables.py
 ├── figures/
+│   ├── figures_REV2.zip   # all 54 original PNG/SVG visualizations
 │   ├── performance/
 │   ├── training/
 │   └── comparisons/
-├── architectures/
+├── architectures/        # 13 SVG diagrams + 13 DOT sources
 ├── docs/
 │   ├── FIL_ROUGE_SCIENTIFIQUE.md
 │   ├── README_LIVE_NOTEBOOKS.md
@@ -129,21 +133,31 @@ PIRL-TC-predictive-information-authority/
     └── README.md
 ```
 
-Original notebook names are retained to preserve source traceability and generator compatibility. The tree is the target architecture, not a claim that all files have been transferred.
+Original notebook names are retained to preserve source traceability and generator compatibility. Binary transport limits required three large source files to be stored in chunks; restoration reproduces their original bytes. The historical figure ZIP contains all original PNG/SVG plots; selected plots are also directly browsable.
 
-## Installation and reproducibility (after required assets are present)
+## Installation and reproducibility
 
 Python 3.11+:
 
 ```bash
 git clone https://github.com/imadmlf/PIRL-TC-predictive-information-authority.git
 cd PIRL-TC-predictive-information-authority
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt notebook
+python data/restore_data.py
+python results/restore_tables.py
 python -m compileall -q src
 jupyter notebook
 ```
 
-Run the notebooks in order, with a fresh kernel for each chapter. Use `LOAD_CHECKPOINT` to replay reference models or `TRAIN` for a new isolated experiment. Reference tables are used for verification only, not as simulation outputs. Do not run legacy training scripts against the frozen checkpoints. Data and checkpoint availability and full replay must be checked before declaring the release stable.
+Run the notebooks in order, with a fresh kernel for each chapter. Use `LOAD_CHECKPOINT` to replay reference models or `TRAIN` for a new isolated experiment. Reference tables are used for verification only, not as simulation outputs. Do not run legacy training scripts against the frozen checkpoints. The original prepared data and checkpoints were checked against all 40 historical SHA-256 entries. The full local replay produced 56 method/partition rows; all 12 reference metrics passed (largest absolute difference: 3.552714e-15). The 15 notebooks were parsed and their Python code cells compiled; the full replay was performed through the common chapter engine, not by separately executing each notebook in a fresh GitHub checkout. No independent TEST run or retraining is claimed.
+
+For a full replay from the repository root, run:
+
+```bash
+python -c "import sys; sys.path.insert(0, 'src'); from notebook_engine import ChapterExperiment; e=ChapterExperiment('00b'); e.run(); print(e.verify())"
+```
+
+See [replay verification CSV](results/reproducibility/GITHUB_v1.0.0_replay_verification.csv).
 
 ## Experimental framework
 

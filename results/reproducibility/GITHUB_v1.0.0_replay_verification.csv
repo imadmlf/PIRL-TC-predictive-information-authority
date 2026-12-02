@@ -1,0 +1,13 @@
+metric,max_abs_delta,passed
+IAE,4.440892098500626e-16,True
+Energy_proxy,1.1102230246251565e-16,True
+Energy_proxy_full,1.1102230246251565e-16,True
+IAVU_timeweighted,1.7763568394002505e-15,True
+Safety_violation_sum,0.0,True
+D_min,3.552713678800501e-15,True
+above24_min,3.552713678800501e-15,True
+below20_min,1.7763568394002505e-15,True
+active_rate,1.1102230246251565e-16,True
+local_VoI_mean,1.0104764247564901e-16,True
+J_PID,4.440892098500626e-16,True
+comfort_gain_pct,3.552713678800501e-15,True

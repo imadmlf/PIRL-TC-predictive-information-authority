@@ -7,3 +7,8 @@ venv/
 runs/*
 !runs/README.md
 .DS_Store
+data/mono_D.npz
+data/mono_D.npz.tmp
+results/tables/episodes_s11.csv
+results/tables/episodes_s23.csv
+results/tables/*.tmp
