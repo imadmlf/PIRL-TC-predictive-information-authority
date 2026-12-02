@@ -14,7 +14,7 @@ This repository studies when future information deserves to change the action of
 
 
 <p align="center">
-  <img src="architectures/global_scientific_architecture.gif" alt="Animated PIRL-TC global scientific architecture" width="1000">
+  <img src="architectures/global_scientific_architecture.gif" alt="Animated PIRL-TC global scientific architecture" width="1200">
 </p>
 
 
