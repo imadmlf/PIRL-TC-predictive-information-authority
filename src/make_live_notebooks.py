@@ -92,7 +92,7 @@ else:
     print("New experiment: comparison with the frozen historical archive is not asserted.")
 '''
 logs='''# Inspect the selected training logs; optional metadata, never the source of evaluation results.
-log_root = ROOT / "results" if MODE == "LOAD_CHECKPOINT" else experiment.out
+log_root = ROOT / "results" / "training_logs" if MODE == "LOAD_CHECKPOINT" else experiment.out
 training_logs = {}
 for entry in experiment.inventory:
     m, seed = entry["component"], entry["seed"]
@@ -125,7 +125,7 @@ ax.set(xlabel="Time outside comfort (min)", ylabel="Relative cost J (PID referen
 fig.tight_layout(); plt.show()
 '''
 nb.write(nb.v4.new_notebook(cells=[md('# Synthèse scientifique PID — résultats recalculés\nLes 28 méthodes sont rejouées à partir des checkpoints. Le témoin matched reste dans l’audit, le TEST est fermé.'),md(intro),code(setup),code('CHAPTER = "00b"\nTITLE = "Comfort–cost trade-off: PID-based control"\n'+config),code(run),code(table),code(scat),code(checks)],metadata=meta),all_path)
-comp=R/'comparison/PI_PID_comparison.ipynb'
+comp=R/'comparison/PI_PID/PI_PID_comparison.ipynb'
 nb.write(nb.v4.new_notebook(cells=[md('# Historical PI/PID comparison\nLe PID est recalculé en direct. La branche PI est une référence historique figée, non réentraînée ici. Coût commun normalisé par le PI historique ; comparaison descriptive, pas ablation causale de D.'),md(intro),code(setup+'\nfrom notebook_engine import historical_comparison, previous_comparison'),code('CHAPTER = "00b"\nTITLE = "PI vs PID"\n'+config),code(run),code('paper1 = historical_comparison(summary)\nprevious = previous_comparison(summary)\ndisplay(paper1.round(5))\ndisplay(previous.round(5))'),code('''x=np.arange(len(paper1));width=.38
 for metric,label in [("D_min","Time outside comfort (min)"),("J_common","Common relative cost")]:
     fig,ax=plt.subplots(figsize=(12, max(4, .4*len(paper1))))

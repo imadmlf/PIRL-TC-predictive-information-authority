@@ -1,0 +1,16 @@
+notebook,code_cells,executed_code_cells,errors,mode
+notebooks/00_PID_Protocol_and_PID_reference.ipynb,9,9,0,LOAD_CHECKPOINT
+notebooks/00b_PID_Research_synthesis.ipynb,6,6,0,LOAD_CHECKPOINT
+notebooks/01_PID_Negative_baseline_-_direct_TD3.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/02_PID_Residual_PID-TD3.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/03_PID_Adaptive_predictive_authority.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/04_PID_Information_value_-_oracle_semantic_benchmark.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/05_PID_Learnable_semantic_forecaster.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/06_PID_Uncertainty-aware_semantic_forecasting.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/07_PID_Closed-loop_information_value_diagnostics.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/08_PID_VoI-guided_residual_reinforcement_learning.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/09_PID_Control-sufficient_future_representation.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/10_PID_Hybrid_representation_and_actionability.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/11_PID_Smooth_future_actionability.ipynb,8,8,0,LOAD_CHECKPOINT
+notebooks/11bis_PID_Refined_hybrid_predictive_hold.ipynb,8,8,0,LOAD_CHECKPOINT
+comparison/PI_PID_comparison.ipynb,6,6,0,LOAD_CHECKPOINT

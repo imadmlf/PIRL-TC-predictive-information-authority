@@ -131,7 +131,7 @@ class ChapterExperiment:
     def verify(self,atol=1e-6,rtol=1e-8):
         """Only reference validation reads archived CSV; no fallback or substitution."""
         if self.mode!='LOAD_CHECKPOINT' or self.seeds!=tuple(tr.SEEDS):raise ValueError('Verification requires original checkpoints and both seeds')
-        ref=pd.read_csv(ROOT/'results/ALL_METHODS_PID.csv').set_index(['partition','method']);a=self.summary.set_index(['partition','method']);b=ref.loc[a.index]
+        ref=pd.read_csv(ROOT/'results/tables/ALL_METHODS_PID.csv').set_index(['partition','method']);a=self.summary.set_index(['partition','method']);b=ref.loc[a.index]
         cols=M+['J_PID','comfort_gain_pct'];d=(a[cols]-b[cols]).abs();ok=np.isclose(a[cols],b[cols],rtol=rtol,atol=atol,equal_nan=True)
         report=pd.DataFrame({'metric':cols,'max_abs_delta':d.max().values,'passed':ok.all(axis=0)});report.to_csv(self.out/'reference_check.csv',index=False)
         if not ok.all():raise AssertionError(report.to_string(index=False))
@@ -155,8 +155,8 @@ def paired_bootstrap(daily,reference='normal',n=5000,seed=20261128):
 
 def historical_comparison(summary):
     """PID live outputs vs immutable historical PI tables, common PI denominator."""
-    old=pd.read_csv(ROOT/'comparison/previous_paired_summary.csv');ref=old[(old.partition=='evaluation')&(old.branch=='PI')].set_index('method').loc['normal'];new=summary[summary.partition=='evaluation'].set_index('method').copy();new['J_common']=relative_cost(new,ref)
-    old=pd.read_csv(ROOT/'comparison/paper1_original_summary.csv').set_index('method');ext=pd.read_csv(ROOT/'comparison/paper1_NB11bis.csv').set_index('label')
+    old=pd.read_csv(ROOT/'comparison/PI_PID/previous_paired_summary.csv');ref=old[(old.partition=='evaluation')&(old.branch=='PI')].set_index('method').loc['normal'];new=summary[summary.partition=='evaluation'].set_index('method').copy();new['J_common']=relative_cost(new,ref)
+    old=pd.read_csv(ROOT/'comparison/PI_PID/paper1_original_summary.csv').set_index('method');ext=pd.read_csv(ROOT/'comparison/PI_PID/paper1_NB11bis.csv').set_index('label')
     mapping={'normal':'PI_NORMAL','direct_reactive':'Direct_TD3_reactive','direct_forecast':'Direct_TD3_predictive','reactive':'TD3_reactive','forecast':'TD3_forecast','sac_reactive':'SAC_reactive','sac_forecast':'SAC_forecast','ppo_reactive':'PPO_reactive','ppo_forecast':'PPO_forecast','adaptive_authority':'TD3_Authority','semantic':'LearnedSemantic','uncertainty_gate':'TD3_Uncertainty','voi_gate':'TD3_VoI','actionability_gate':'TD3_Actionability','model_grid':'FAI_5_ACTION_GRID','smooth_gate':'TD3_SmoothActionability','learned_smooth':'TD3_SmoothFutureComplete','hold_actor':'Refined Hybrid (comfort bound)'}
     rows=[]
     for m,b in mapping.items():
@@ -165,7 +165,7 @@ def historical_comparison(summary):
     return pd.DataFrame(rows)
 
 def previous_comparison(summary):
-    old=pd.read_csv(ROOT/'comparison/previous_paired_summary.csv');orig=old[(old.partition=='evaluation')&(old.branch=='PI')].set_index('method');ref=orig.loc['normal'];ev=summary[summary.partition=='evaluation'].set_index('method');comp=ev.copy();comp['J_common']=relative_cost(comp,ref)
+    old=pd.read_csv(ROOT/'comparison/PI_PID/previous_paired_summary.csv');orig=old[(old.partition=='evaluation')&(old.branch=='PI')].set_index('method');ref=orig.loc['normal'];ev=summary[summary.partition=='evaluation'].set_index('method');comp=ev.copy();comp['J_common']=relative_cost(comp,ref)
     mapping={'normal':'normal','reactive':'reactive','forecast':'forecast','gains':'gains','oracle':'oracle','semantic':'semantic','uncertainty_gate':'uncertainty','voi_gate':'voi','actionability_gate':'actionability','smooth_gate':'smooth','learned_smooth':'learned_smooth','hold_actor':'refined_hold_new_actor','hold_no_actor':'refined_hold_no_actor'}
     rows=[]
     for m,p in mapping.items():
