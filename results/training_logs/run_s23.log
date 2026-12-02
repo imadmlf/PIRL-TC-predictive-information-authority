@@ -1,0 +1,56 @@
+TRAINED PID direct_reactive 23 updates 1800 selected 501 cal (26.78149628149628, np.float64(2.9980909780660263))
+TRAINED PID direct_forecast 23 updates 1800 selected 1461 cal (26.813547563547562, np.float64(3.364293986141622))
+TRAINED PID ae 23 updates 1800 selected 501 cal (26.78149628149628, np.float64(3.243638363688845))
+TRAINED PID csfr 23 updates 1800 selected 21 cal (26.82156038406038, np.float64(3.3093613004182876))
+TRAINED PID hybrid 23 updates 1800 selected 501 cal (26.82499444999445, np.float64(3.395550945043113))
+EVAL 23 calibration normal
+EVAL 23 calibration matched
+EVAL 23 calibration reactive
+EVAL 23 calibration forecast
+EVAL 23 calibration gains
+EVAL 23 calibration semantic
+EVAL 23 calibration oracle
+EVAL 23 calibration direct_reactive
+EVAL 23 calibration direct_forecast
+EVAL 23 calibration ae
+EVAL 23 calibration csfr
+EVAL 23 calibration hybrid
+EVAL 23 calibration adaptive_authority
+EVAL 23 calibration oracle_grid
+EVAL 23 calibration uncertainty_gate
+EVAL 23 calibration voi_gate
+EVAL 23 calibration csfr_voi
+EVAL 23 calibration actionability_gate
+EVAL 23 calibration hybrid_actionability
+EVAL 23 calibration model_grid
+EVAL 23 calibration smooth_gate
+EVAL 23 calibration hybrid_smooth
+EVAL 23 calibration learned_smooth
+EVAL 23 calibration hold_actor
+EVAL 23 calibration hold_no_actor
+EVAL 23 evaluation normal
+EVAL 23 evaluation matched
+EVAL 23 evaluation reactive
+EVAL 23 evaluation forecast
+EVAL 23 evaluation gains
+EVAL 23 evaluation semantic
+EVAL 23 evaluation oracle
+EVAL 23 evaluation direct_reactive
+EVAL 23 evaluation direct_forecast
+EVAL 23 evaluation ae
+EVAL 23 evaluation csfr
+EVAL 23 evaluation hybrid
+EVAL 23 evaluation adaptive_authority
+EVAL 23 evaluation oracle_grid
+EVAL 23 evaluation uncertainty_gate
+EVAL 23 evaluation voi_gate
+EVAL 23 evaluation csfr_voi
+EVAL 23 evaluation actionability_gate
+EVAL 23 evaluation hybrid_actionability
+EVAL 23 evaluation model_grid
+EVAL 23 evaluation smooth_gate
+EVAL 23 evaluation hybrid_smooth
+EVAL 23 evaluation learned_smooth
+EVAL 23 evaluation hold_actor
+EVAL 23 evaluation hold_no_actor
+DONE 23

@@ -1,0 +1,13 @@
+TRAINED PID reactive 11 updates 1 selected 1 cal (26.78149628149628, np.float64(3.3023309649104453))
+TRAINED PID forecast 11 updates 1 selected 1 cal (26.78149628149628, np.float64(3.3023309649104453))
+TRAINED PID gains 11 updates 1 selected 1 cal (26.78149628149628, np.float64(3.3023309649104453))
+TRAINED SAC reactive 11 1 1 (26.884289321789318, np.float64(3.3487790748295376))
+TRAINED PPO reactive 11 1 1 (26.884289321789318, np.float64(3.3504060975963887))
+         method     J_PID
+0      forecast  3.536576
+1         gains  3.536576
+2        normal  3.500000
+3  ppo_reactive  3.582713
+4      reactive  3.536576
+5  sac_reactive  3.581512
+TRAIN_SMOKE_PASS /mnt/data/pid_live/fullpaper1withPID/runs/02_TRAIN_20261128T211110_697199

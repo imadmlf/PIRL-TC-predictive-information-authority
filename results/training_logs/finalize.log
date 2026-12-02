@@ -1,0 +1,17 @@
+['Normal PI', 'Smooth original', 'Smooth adjusted', 'Smooth energy', 'Thermal Shield (archived)', 'Fixed Shield (matched ablation)', 'Adaptive Shield', 'Multi-step', 'Selective preheat', 'Forecast Margin Shield', 'Predictive Hold', 'Hybrid Hold', 'Refined Hold (lower J)', 'Refined Hybrid (comfort bound)']
+EXECUTED 00_PID_Protocol_and_PID_reference.ipynb
+EXECUTED 00b_PID_Research_synthesis.ipynb
+EXECUTED 01_PID_Negative_baseline_-_direct_TD3.ipynb
+EXECUTED 02_PID_Residual_PID-TD3.ipynb
+EXECUTED 03_PID_Adaptive_predictive_authority.ipynb
+EXECUTED 04_PID_Information_value_-_oracle_semantic_benchmark.ipynb
+EXECUTED 05_PID_Learnable_semantic_forecaster.ipynb
+EXECUTED 06_PID_Uncertainty-aware_semantic_forecasting.ipynb
+EXECUTED 07_PID_Closed-loop_information_value_diagnostics.ipynb
+EXECUTED 08_PID_VoI-guided_residual_reinforcement_learning.ipynb
+EXECUTED 09_PID_Control-sufficient_future_representation.ipynb
+EXECUTED 10_PID_Hybrid_representation_and_actionability.ipynb
+EXECUTED 11_PID_Smooth_future_actionability.ipynb
+EXECUTED 11bis_PID_Refined_hybrid_predictive_hold.ipynb
+EXECUTED PI_PID_comparison.ipynb
+Total executed: 15

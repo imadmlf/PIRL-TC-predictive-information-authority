@@ -1,0 +1,56 @@
+TRAINED PID direct_reactive 11 updates 1800 selected 21 cal (26.78149628149628, np.float64(2.9967822315840396))
+TRAINED PID direct_forecast 11 updates 1800 selected 21 cal (26.78149628149628, np.float64(2.9967822315840396))
+TRAINED PID ae 11 updates 1800 selected 501 cal (26.78149628149628, np.float64(3.2166315703112742))
+TRAINED PID csfr 11 updates 1800 selected 21 cal (26.78149628149628, np.float64(3.3016575168620577))
+TRAINED PID hybrid 11 updates 1800 selected 261 cal (26.78149628149628, np.float64(3.227756708008128))
+EVAL 11 calibration normal
+EVAL 11 calibration matched
+EVAL 11 calibration reactive
+EVAL 11 calibration forecast
+EVAL 11 calibration gains
+EVAL 11 calibration semantic
+EVAL 11 calibration oracle
+EVAL 11 calibration direct_reactive
+EVAL 11 calibration direct_forecast
+EVAL 11 calibration ae
+EVAL 11 calibration csfr
+EVAL 11 calibration hybrid
+EVAL 11 calibration adaptive_authority
+EVAL 11 calibration oracle_grid
+EVAL 11 calibration uncertainty_gate
+EVAL 11 calibration voi_gate
+EVAL 11 calibration csfr_voi
+EVAL 11 calibration actionability_gate
+EVAL 11 calibration hybrid_actionability
+EVAL 11 calibration model_grid
+EVAL 11 calibration smooth_gate
+EVAL 11 calibration hybrid_smooth
+EVAL 11 calibration learned_smooth
+EVAL 11 calibration hold_actor
+EVAL 11 calibration hold_no_actor
+EVAL 11 evaluation normal
+EVAL 11 evaluation matched
+EVAL 11 evaluation reactive
+EVAL 11 evaluation forecast
+EVAL 11 evaluation gains
+EVAL 11 evaluation semantic
+EVAL 11 evaluation oracle
+EVAL 11 evaluation direct_reactive
+EVAL 11 evaluation direct_forecast
+EVAL 11 evaluation ae
+EVAL 11 evaluation csfr
+EVAL 11 evaluation hybrid
+EVAL 11 evaluation adaptive_authority
+EVAL 11 evaluation oracle_grid
+EVAL 11 evaluation uncertainty_gate
+EVAL 11 evaluation voi_gate
+EVAL 11 evaluation csfr_voi
+EVAL 11 evaluation actionability_gate
+EVAL 11 evaluation hybrid_actionability
+EVAL 11 evaluation model_grid
+EVAL 11 evaluation smooth_gate
+EVAL 11 evaluation hybrid_smooth
+EVAL 11 evaluation learned_smooth
+EVAL 11 evaluation hold_actor
+EVAL 11 evaluation hold_no_actor
+DONE 11
