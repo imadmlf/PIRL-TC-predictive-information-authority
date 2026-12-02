@@ -1,0 +1,16 @@
+# RLTC – Fresh PI-PID | Extension PID V2
+
+## Objectif
+Tester si l'optimisation des pondérations et des marges du Refined Hybrid Predictive Hold avec PID peut améliorer le compromis confort/coût sur Aalborg Room D. Cette extension est une recherche de paramètres de la couche prédictive physique, **sans nouvel entraînement neuronal**. L'acteur est omis à la suite de l'ablation précédente, qui n'a pas démontré de bénéfice de sa proposition. Il s'agit de simulation calibrée et non de commande réelle du bâtiment.
+
+## Protocole
+PID fixe (Kp=800, Ki=5, Kd=0.5, filtre dérivé 30 min). Horizon 6 pas de 5 min, préparation de 60 min, mêmes contraintes physiques et trois graines de bruit 1701–1703. Référence J : PI normal original (400,20,0), recalculée sur chaque partition. 12 configurations incluant le point de référence (wE=0.7, wM=5, marge=0.6, guard=0.8). La grille complète figure dans `grid_train_cal.csv`. Sous-ensemble froid : épisodes TRAIN dont la température mesurée à l'initialisation (60 min avant la session) est inférieure à 22 °C. Les autres épisodes TRAIN ne sont pas utilisés pour cette grille. Les configurations sont admissibles si D, IAE et proxy énergétique total sur ce sous-ensemble ne dépassent pas le PID Hold de référence, et si D et proxy total en CALIBRATION n'augmentent pas. Parmi celles admissibles, minimiser J de CALIBRATION puis D. Les règles ont été fixées avant le calcul. Evaluation historique exclusivement du point retenu et de la référence. TEST fermé. Aucun nouvel apprentissage TD3.
+
+## Résultats
+Sur CALIBRATION, le point 0 a J=3.171365; le point 6 a J=3.118047 mais le sous-ensemble froid montre D=2.419084 min vs 2.409560 et IAE=0.880496 vs 0.860410. Le point 9 est admissible mais J=3.171482, légèrement supérieur au point 0. Seuls 0 et 9 passent les conditions. La sélection conserve le point 0. Sur l'évaluation historique (226 épisodes), PID Hold donne D=8.803723 min, J=3.216528, IAE=1.132403 °C·h, proxy session=0.510031 et proxy préparation+session=0.943766. Les résultats reproduisent le PID Hold sans acteur de la campagne antérieure. PI Hold sans acteur de la même campagne : D=8.803723 et J=3.212880. Aucun progrès simultané démontré; pas de preuve de généralisation, de gain électrique mesuré ou de stabilité. Les critères d'admissibilité sont conservateurs et le sous-ensemble froid ne couvre pas tous les cas.
+
+## Reproduction
+Extraire le présent dossier `PID_enhancement/` dans le répertoire contenant les fichiers `train.py`, `enhancement.py` et les données Room D du ZIP Fresh PI-PID. Installer les dépendances de ce ZIP puis exécuter `python PID_enhancement/experiment.py`. Les fichiers CSV et `run.log` sont les sorties effectivement calculées. Les checkpoints originaux sont conservés sans changement. Les colonnes start et noise du résumé sont des identifiants moyennés automatiquement et ne sont pas des métriques physiques.
+
+## Suite proposée
+Essayer un nouvel entraînement de réglage adaptatif avec une récompense axée sur les violations évitables et un mécanisme de protection de la préparation, à budget et graines identiques pour PI/PID. Ne pas sélectionner à partir de l'évaluation historique. Cette piste n'a pas été entraînée dans cette extension.
