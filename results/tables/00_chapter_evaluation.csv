@@ -1,0 +1,2 @@
+method,partition,display,IAE,Energy_proxy,Energy_proxy_full,IAVU_timeweighted,Safety_violation_sum,D_min,above24_min,below20_min,active_rate,local_VoI_mean,J_PID,comfort_gain_pct
+normal,evaluation,PID normal,1.2777044988511943,0.42076918209493464,0.42076918209493464,21.263926067207404,0.0,12.735699143106551,2.556490834268612,10.179208308837937,0.0,,3.5,0.0
