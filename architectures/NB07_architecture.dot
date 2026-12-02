@@ -1,0 +1,12 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.28", ranksep="0.38", labelloc=t, label="NB07 | Valeur en boucle fermée — PID Room D", fontname="DejaVu Sans", fontsize=18];
+node [shape=box, style="rounded,filled", fillcolor="#F2F6FA", color="#446482", fontname="DejaVu Sans", fontsize=11, margin="0.17,0.12"];
+edge [color="#446482", arrowsize=.7];
+n0 [label="Propositions TD3 réactive et prédictive"];
+n1 [label="Valeur prospective locale"];
+n2 [label="Rejeux appariés en boucle fermée"];
+n3 [label="Mesures journalières / bootstrap"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+}

@@ -1,0 +1,15 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.28", ranksep="0.38", labelloc=t, label="NB11bis | Refined Hybrid Hold — PID Room D", fontname="DejaVu Sans", fontsize=18];
+node [shape=box, style="rounded,filled", fillcolor="#F2F6FA", color="#446482", fontname="DejaVu Sans", fontsize=11, margin="0.17,0.12"];
+edge [color="#446482", arrowsize=.7];
+n0 [label="État + forecast ; PID de continuation"];
+n1 [label="12 demandes candidates / 3 scénarios"];
+n2 [label="Coût robuste + pénalité corridor"];
+n3 [label="Softmax + protection thermique"];
+n4 [label="Vanne contrainte / Room D"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n0 [constraint=false, style=dashed, label="retour état", fontname="DejaVu Sans", fontsize=9];
+}

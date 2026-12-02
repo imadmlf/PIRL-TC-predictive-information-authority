@@ -1,0 +1,15 @@
+digraph G {
+graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.28", ranksep="0.38", labelloc=t, label="NB05 | Forecaster sémantique — PID Room D", fontname="DejaVu Sans", fontsize=18];
+node [shape=box, style="rounded,filled", fillcolor="#F2F6FA", color="#446482", fontname="DejaVu Sans", fontsize=11, margin="0.17,0.12"];
+edge [color="#446482", arrowsize=.7];
+n0 [label="État 17 + forecast 20"];
+n1 [label="Deux MLP 37-64-64-6"];
+n2 [label="Descripteurs sémantiques + état"];
+n3 [label="TD3 résiduel + PID"];
+n4 [label="Contraintes / Room D"];
+n0 -> n1;
+n1 -> n2;
+n2 -> n3;
+n3 -> n4;
+n4 -> n0 [constraint=false, style=dashed, label="retour état", fontname="DejaVu Sans", fontsize=9];
+}
