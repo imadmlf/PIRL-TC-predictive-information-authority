@@ -12,7 +12,8 @@ This repository studies when future information deserves to change the action of
 
 ### Animated architecture
 
-![Animated PIRL-TC global scientific architecture](architectures/global_scientific_architecture.gif)
+![Animated PIRL-TC global scientific architecture](architectures/global_scientific_architecture.gif){width=800px}
+
 
 Conceptual synthesis of the research trajectory: measured disturbances and indoor temperature, classical PID, bounded residual RL, causal forecasting, uncertainty, value of information (VoI), predictive authority and actionability, constrained valve control, and thermal feedback. Not all experimental variants use all blocks. The comfort band (20–24 °C) is a control objective, not a guarantee of continuous comfort or physical deployment.
 
