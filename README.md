@@ -46,6 +46,105 @@ archive/         Legacy research scripts
 runs/            Local new runs (not tracked)
 ```
 
+## Role of each directory
+
+| Directory | Purpose |
+|---|---|
+| `src/` | Thermal model, PID, TD3, SAC, PPO, training, forecasting and predictive authority mechanisms. |
+| `notebooks/` | Scientific questions, hypotheses, mathematical equations, implementations and results. |
+| `data/` | Prepared Aalborg Room D measurements, partitions and provenance. |
+| `checkpoints/` | 38 historical trained checkpoints for experimental replay. |
+| `results/` | Experimental CSV tables, training logs and reproducibility checks. |
+| `figures/` | Temperature, control, comfort, cost and method comparisons. |
+| `architectures/` | PID, residual RL, VoI, predictive authority and actionability diagrams. |
+| `docs/` | Mathematical methodology, scientific narrative and improvement history. |
+| `comparison/` | Historical PI–PID comparison already included in Paper 1 only. |
+| `audit/` | Experimental transparency and preparation-window control. |
+| `archive/` | Legacy scripts kept separate from executable code. |
+| `runs/` | New local training/replay outputs, isolated from frozen reference files. |
+
+### Target file tree (v1.0.0)
+
+```text
+PIRL-TC-predictive-information-authority/
+├── README.md
+├── CHANGELOG.md
+├── CITATION.cff
+├── requirements.txt
+├── .gitignore
+├── src/
+│   ├── physics_reference.py
+│   ├── train.py
+│   ├── td3.py
+│   ├── run_pid.py
+│   ├── extra_rl.py
+│   ├── enhancement.py
+│   ├── notebook_engine.py
+│   └── make_live_notebooks.py
+├── notebooks/
+│   ├── 00_PID_Protocol_and_PID_reference.ipynb
+│   ├── 00b_PID_Research_synthesis.ipynb
+│   ├── 01_PID_Negative_baseline_-_direct_TD3.ipynb
+│   ├── 02_PID_Residual_PID-TD3.ipynb
+│   ├── 03_PID_Adaptive_predictive_authority.ipynb
+│   ├── 04_PID_Information_value_-_oracle_semantic_benchmark.ipynb
+│   ├── 05_PID_Learnable_semantic_forecaster.ipynb
+│   ├── 06_PID_Uncertainty-aware_semantic_forecasting.ipynb
+│   ├── 07_PID_Closed-loop_information_value_diagnostics.ipynb
+│   ├── 08_PID_VoI-guided_residual_reinforcement_learning.ipynb
+│   ├── 09_PID_Control-sufficient_future_representation.ipynb
+│   ├── 10_PID_Hybrid_representation_and_actionability.ipynb
+│   ├── 11_PID_Smooth_future_actionability.ipynb
+│   └── 11bis_PID_Refined_hybrid_predictive_hold.ipynb
+├── data/
+│   ├── README.md
+│   ├── mono_D.npz
+│   └── episodes_D.csv
+├── checkpoints/          # 38 historical models + manifest
+├── results/
+│   ├── tables/
+│   ├── training_logs/
+│   └── reproducibility/
+├── figures/
+│   ├── performance/
+│   ├── training/
+│   └── comparisons/
+├── architectures/
+├── docs/
+│   ├── FIL_ROUGE_SCIENTIFIQUE.md
+│   ├── README_LIVE_NOTEBOOKS.md
+│   ├── README_ORGANISATION.md
+│   ├── methodology/
+│   ├── improvement_history/
+│   └── REPORT.html
+├── comparison/
+│   ├── README.md
+│   └── PI_PID/
+├── audit/
+│   ├── README.md
+│   └── preparation_control.csv
+├── archive/
+│   └── research_legacy/
+└── runs/
+    └── README.md
+```
+
+Original notebook names are retained to preserve source traceability and generator compatibility. The tree is the target architecture, not a claim that all files have been transferred.
+
+## Installation and reproducibility (after required assets are present)
+
+Python 3.11+:
+
+```bash
+git clone https://github.com/imadmlf/PIRL-TC-predictive-information-authority.git
+cd PIRL-TC-predictive-information-authority
+python -m pip install -r requirements.txt
+python -m compileall -q src
+jupyter notebook
+```
+
+Run the notebooks in order, with a fresh kernel for each chapter. Use `LOAD_CHECKPOINT` to replay reference models or `TRAIN` for a new isolated experiment. Reference tables are used for verification only, not as simulation outputs. Do not run legacy training scripts against the frozen checkpoints. Data and checkpoint availability and full replay must be checked before declaring the release stable.
+
 ## Experimental framework
 
 Room D measurements drive a calibrated heating simulation, not a physical closed-loop deployment. Sampling is 5 min, with 60 min preparation and 60 min evaluation; target 22 °C, comfort band 20–24 °C. PID gains: Kp=800, Ki=5, Kd=0.5, derivative filter 30 min. TRAIN: 951 episodes; CALIBRATION: 216; historical EVALUATION: 226; independent TEST: 328 (closed). Training seeds 11 and 23; noise seeds 1701–1703.

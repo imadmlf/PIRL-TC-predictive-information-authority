@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite this repository."
+title: "PIRL-TC — Predictive Information Authority"
+type: software
+authors:
+  - family-names: Maalouf
+    given-names: Imad
+    email: imadmaalouf02@gmail.com
+repository-code: https://github.com/imadmlf/PIRL-TC-predictive-information-authority
