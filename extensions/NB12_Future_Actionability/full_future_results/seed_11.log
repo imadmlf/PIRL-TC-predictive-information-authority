@@ -1,0 +1,16 @@
+severity_priority 11 1 direct 660 (0, np.float64(6.220563577519515)) changed 0.20224325271643884
+severity_priority 11 1 critic 660 (0, np.float64(6.221344030031442)) changed 0.20224325271643884
+severity_priority 11 2 direct 1380 (0, np.float64(6.2094474961267245)) changed 0.2204696810375044
+severity_priority 11 2 critic 1380 (0, np.float64(6.209541630277952)) changed 0.2204696810375044
+severity_priority 11 3 direct 2100 (0, np.float64(6.212535773093286)) changed 0.19155275148966
+severity_priority 11 3 critic 2100 (0, np.float64(6.213207769642089)) changed 0.19155275148966
+severity_priority 11 4 direct 2820 (0, np.float64(6.210128869901775)) changed 0.19733613739922887
+severity_priority 11 4 critic 2820 (0, np.float64(6.211719319975336)) changed 0.19733613739922887
+severity_priority 11 5 direct 3540 (0, np.float64(6.206486909248129)) changed 0.1916403785488959
+severity_priority 11 5 critic 3540 (0, np.float64(6.208471090462156)) changed 0.1916403785488959
+severity_priority 11 6 direct 4260 (0, np.float64(6.20467824721128)) changed 0.1838415702769015
+severity_priority 11 6 critic 4260 (0, np.float64(6.20593235677563)) changed 0.1838415702769015
+severity_priority 11 7 direct 4980 (0, np.float64(6.207868698610118)) changed 0.1849807220469681
+severity_priority 11 7 critic 4980 (0, np.float64(6.208404562324452)) changed 0.1849807220469681
+severity_priority 11 8 direct 5700 (0, np.float64(6.2067095606650415)) changed 0.19488257974062392
+severity_priority 11 8 critic 5700 (0, np.float64(6.206965061149985)) changed 0.19488257974062392

@@ -1,0 +1,27 @@
+Terminé : reward_td3.py --benchmark
+Terminé : full_future_td3.py --benchmark
+Terminé : analyse_reward.py
+Terminé : analyse_full.py
+             source               metric  max_abs_delta  passed
+     reward_results                D_min            0.0    True
+     reward_results                  IAE            0.0    True
+     reward_results         Energy_proxy            0.0    True
+     reward_results    Energy_proxy_full            0.0    True
+     reward_results    IAVU_timeweighted            0.0    True
+     reward_results Safety_violation_sum            0.0    True
+     reward_results                J_PID            0.0    True
+     reward_results                    n            0.0    True
+     reward_results                worse            0.0    True
+     reward_results              max_gap            0.0    True
+     reward_results    changed_decisions            0.0    True
+full_future_results                D_min            0.0    True
+full_future_results                  IAE            0.0    True
+full_future_results         Energy_proxy            0.0    True
+full_future_results    Energy_proxy_full            0.0    True
+full_future_results    IAVU_timeweighted            0.0    True
+full_future_results Safety_violation_sum            0.0    True
+full_future_results                J_PID            0.0    True
+full_future_results                    n            0.0    True
+full_future_results                worse            0.0    True
+full_future_results              max_gap            0.0    True
+full_future_results    changed_decisions            0.0    True

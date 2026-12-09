@@ -1,0 +1,11 @@
+  partition                          method     D_min      IAE  Energy_proxy  Energy_proxy_full  IAVU_timeweighted  Safety_violation_sum  changed    delta    J_PID    n  worse  max_gap  changed_decisions
+calibration                   NB12_original 27.299772 1.992342      0.009204           0.016979           0.690546                   0.0 0.000000 0.000000 3.129905 1296      0        0                  0
+calibration        severity_priority_critic 27.299772 1.992326      0.009083           0.016858           0.695420                   0.0 1.858021 0.017670 3.129206 1296      0        0               1975
+calibration severity_priority_critic_masked 27.299772 1.992354      0.009104           0.016878           0.692944                   0.0 1.239711 0.007788 3.129215 1296      0        0               1347
+calibration        severity_priority_direct 27.299772 1.992341      0.008977           0.016751           0.699233                   0.0 2.437714 0.024246 3.128569 1296      0        0               2610
+calibration severity_priority_direct_masked 27.299772 1.992355      0.009079           0.016853           0.694192                   0.0 2.332741 0.011176 3.129088 1296      0        0               2529
+ evaluation                   NB12_original  8.803723 1.132894      0.493461           0.927195           2.291114                   0.0 0.000000 0.000000 3.206790 1356      0        0                  0
+ evaluation        severity_priority_critic  8.803723 1.133289      0.486288           0.920023           2.532359                   0.0 3.100932 0.514254 3.205674 1356      0        0               4183
+ evaluation severity_priority_critic_masked  8.803723 1.132874      0.494504           0.928239           2.270048                   0.0 2.500833 0.158290 3.207147 1356      0        0               3284
+ evaluation        severity_priority_direct  8.803723 1.133194      0.484070           0.917805           2.608956                   0.0 3.572838 0.616574 3.205182 1356      0        0               4863
+ evaluation severity_priority_direct_masked  8.803723 1.132762      0.494047           0.927781           2.317561                   0.0 3.589814 0.318766 3.207345 1356      0        0               4796

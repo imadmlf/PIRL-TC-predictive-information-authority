@@ -1,0 +1,14 @@
+metric,max_abs_delta,tolerance,passed
+D_min,0.0,1e-06,True
+IAE,5.655316215325001e-10,1e-06,True
+Energy_proxy,2.9691566982847917e-09,1e-06,True
+Energy_proxy_full,2.9691566982847917e-09,1e-06,True
+IAVU_timeweighted,4.7204288033952935e-08,1e-06,True
+Safety_violation_sum,0.0,1e-06,True
+active_rate,0.0,1e-06,True
+action_abs,1.0948676520960987e-08,1e-06,True
+horizon_min,0.0,1e-06,True
+J_PID,2.1323480758894675e-09,1e-06,True
+n,0.0,1e-06,True
+worse,0.0,1e-06,True
+max_gap,0.0,1e-06,True

@@ -1,0 +1,15 @@
+{
+  "checkpoints/PID_forecast_s11.pt": "3d159fd8759c9de8b6f61f563fd36655e8ccf3dd3a0e803c8084472fef57845d",
+  "checkpoints/PID_forecast_s23.pt": "2145d0b0465abccfc3d90e258090ea26eaf8f555d2a60e3df8fbaf981b8116c1",
+  "enhancement.py": "33d695f0ed6ca85e3e996da7751a3065960d89734c3fd5fc51cbea1708c22d84",
+  "episodes_D.csv": "c2afbd3d70ffe6f3c329403355e82038f29d1418f4aa5bdf5f3a32766435aa96",
+  "extra_rl.py": "cbe13dd73d879476b6ca5d38c7760a9a46d34ca54d0287087bdeb9add35804ad",
+  "mono_D.npz": "66bd3ef93fd2c821643f7bd7b724383561d473aa2e4bc7a270c2737751df60f0",
+  "notebook_engine.py": "8430e9af8517c6dc867c3e7e984f3ec46f0025fa97bf76a6c80cf2f14f26543d",
+  "physics_reference.py": "3ee453bb433a896dfd3f41973b39a35d58540d3b34b57868d157aea11dde1706",
+  "requirements.txt": "94fd5ebdeea45415faddf1087859fcda820a12ad968438e05d41111c00848e5d",
+  "results/ALL_METHODS_PID.csv": "581f767cd15342b990aa1218abb8b5718a8d25d2fe18959156bc9245edf02b82",
+  "run_pid.py": "696206c0bfaf12059c677026e4a8982a251212a0be875fe7bab276047ada8dae",
+  "td3.py": "7ce79c5e6f518f87694780623403450a458d8d2460fe464dbc4e4aff308b9eb0",
+  "train.py": "94a76a5fca623b83e7d328c9e6034d42a0771ee55abb3586550175c62b2247ba"
+}

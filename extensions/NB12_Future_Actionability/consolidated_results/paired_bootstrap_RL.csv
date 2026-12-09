@@ -1,0 +1,19 @@
+method,reference,delta_J,lo95,hi95,gain_pct,days,resamples,observation,label,reference_label
+aligned_critic,NB12_original,-6.63587157161416e-05,-0.0013073032611579,0.0008865053462723,0.0020693190352805,27,10000,47,TD3 reward alignée (critiques),TPAH–TD3 (NB12 original)
+aligned_critic,aligned_critic_masked,0.0011586704368262,0.0005202698190682,0.001907423010029,-0.036145592131942,27,10000,47,TD3 reward alignée (critiques),"TD3 reward alignée (critiques, futur masqué)"
+aligned_critic_masked,NB12_original,-0.0012250291525424,-0.0025124116065546,-0.000401358032126,0.038201103152291,27,10000,47,"TD3 reward alignée (critiques, futur masqué)",TPAH–TD3 (NB12 original)
+aligned_direct,NB12_original,0.0001252497068255,-0.0010482844381389,0.001016777728746,-0.003905765801826,27,10000,47,TD3 reward alignée,TPAH–TD3 (NB12 original)
+aligned_direct,aligned_direct_masked,0.0012504225041634,0.0006533022603861,0.0019606598772661,-0.039006651501916,27,10000,47,TD3 reward alignée,TD3 reward alignée (futur masqué)
+aligned_direct_masked,NB12_original,-0.0011251727973378,-0.0023994666508631,-0.0003016783876531,0.0350871993585188,27,10000,47,TD3 reward alignée (futur masqué),TPAH–TD3 (NB12 original)
+severity_priority_critic,NB12_original,-0.0006397127358321,-0.0020072298914503,0.0003997055709732,0.0199486944115978,27,10000,47,Actionability-Aware TD3 (critiques),TPAH–TD3 (NB12 original)
+severity_priority_critic,severity_priority_critic_masked,0.0004237323230045,-6.594209916297444e-05,0.0009962440105237,-0.013217980912028,27,10000,47,Actionability-Aware TD3 (critiques),"Actionability-Aware TD3 (critiques, futur masqué)"
+severity_priority_critic_masked,NB12_original,-0.0010634450588367,-0.0022432213506136,-0.0002852512617139,0.0331622919382046,27,10000,47,"Actionability-Aware TD3 (critiques, futur masqué)",TPAH–TD3 (NB12 original)
+severity_priority_direct,NB12_original,-0.0016097656405498,-0.0033606042897043,-0.000511952265458,0.0501986611159743,27,10000,47,Actionability-Aware TD3,TPAH–TD3 (NB12 original)
+severity_priority_direct,severity_priority_direct_masked,0.0006806608488649,0.0001682661972755,0.0013450276191389,-0.0212407845608719,27,10000,47,Actionability-Aware TD3,Actionability-Aware TD3 (futur masqué)
+severity_priority_direct_masked,NB12_original,-0.0022904264894147,-0.0041997232423758,-0.0010784195616756,0.0714242746005622,27,10000,47,Actionability-Aware TD3 (futur masqué),TPAH–TD3 (NB12 original)
+severity_priority_critic,NB12_original,-0.0011164532278709,-0.0030820346381425,0.0004403312146356,0.0348152897701181,27,10000,137,Full Future TD3 (critiques),TPAH–TD3 (NB12 original)
+severity_priority_critic,severity_priority_critic_masked,-0.0014734593940124,-0.0034032504058121,-7.893985281602925e-05,0.0459429952874068,27,10000,137,Full Future TD3 (critiques),"Full Future TD3 (critiques, futur masqué)"
+severity_priority_critic_masked,NB12_original,0.0003570061661415,-2.1830571740955035e-05,0.0008377014117634,-0.0111328202683669,27,10000,137,"Full Future TD3 (critiques, futur masqué)",TPAH–TD3 (NB12 original)
+severity_priority_direct,NB12_original,-0.0016080338068191,-0.0040397881408065,0.0001811680455598,0.0501446559040497,27,10000,137,Full Future TD3,TPAH–TD3 (NB12 original)
+severity_priority_direct,severity_priority_direct_masked,-0.0021634666889673,-0.004725718251365,-0.0003738263012235,0.0674534982262775,27,10000,137,Full Future TD3,Full Future TD3 (futur masqué)
+severity_priority_direct_masked,NB12_original,0.0005554328821482,6.505329929663574e-05,0.0011586505445493,-0.017320525622666,27,10000,137,Full Future TD3 (futur masqué),TPAH–TD3 (NB12 original)
